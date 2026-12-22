@@ -37,6 +37,7 @@
   background-color: #C50208;
   display: grid;
   grid-row: span 2;
+  gap: 50px;
 }
 
 .sidebar .photo {
