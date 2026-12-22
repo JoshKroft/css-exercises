@@ -29,8 +29,16 @@
 .menu ul {
   font-size: 16px;
   list-style-type: none;
+}
+
+.menu ul {
+  display: grid; 
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.nav ul {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 1fr);
 }
 
 .sidebar {
@@ -46,6 +54,8 @@
   font-size: 12px;
   font-weight: normal;
   border-radius: 10px;
+  display: grid;
+  align-items: center;
 }
 
 
@@ -54,6 +64,8 @@
   color: black;
   font-size: 16px;
   font-weight: normal;
+  display: grid;
+  align-items: center;
 }
 
 .nav {
